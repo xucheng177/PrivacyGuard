@@ -1,0 +1,19 @@
+{
+  "cover_image": "assets/cover-default.png",
+  "camera_index": 0,
+  "camera_width": 1280,
+  "camera_height": 720,
+  "model_path": "models/yolo11n-pose.onnx",
+  "confidence_threshold": 0.3,
+  "nms_iou": 0.45,
+  "keypoint_confidence": 0.5,
+  "min_keypoints": 4,
+  "inference_size": 640,
+  "threads": 0,
+  "target_fps": 15,
+  "restore_stable_seconds": 0.6,
+  "cover_on_unknown": true,
+  "image_fit": "contain",
+  "block_keyboard_while_covered": true,
+  "camera_retry_seconds": 1.5
+}
