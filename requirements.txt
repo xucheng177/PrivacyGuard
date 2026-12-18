@@ -1,0 +1,6 @@
+opencv-python-headless==4.11.0.86
+onnxruntime==1.32.0
+pillow==13.0.0
+numpy==2.5.5
+pygrabber==0.2
+comtypes==1.5.0
