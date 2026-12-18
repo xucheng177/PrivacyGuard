@@ -47,7 +47,7 @@ Copy-Item .\config.example.json .\config.json
 
 ### 设置遮屏图片
 
-`config.example.json` 默认使用 `assets/cover-default.png`。把它换成你喜欢的图片，或在 `config.json` 里把 `cover_image` 改成其他本地图片（PNG/JPEG/BMP/WebP）。相对路径相对于 `config.json` 所在目录。图片每次遮屏时都会重新读取；失败会退化为纯黑全屏。
+`config.example.json` 默认使用 `cover-default.png`。把它换成你喜欢的图片，或在 `config.json` 里把 `cover_image` 改成其他本地图片（PNG/JPEG/BMP/WebP）。相对路径相对于 `config.json` 所在目录。图片每次遮屏时都会重新读取；失败会退化为纯黑全屏。
 
 ## 使用
 
@@ -70,7 +70,7 @@ Copy-Item .\config.example.json .\config.json
 
 | 字段 | 默认 | 说明 |
 |---|---|---|
-| `cover_image` | `assets/cover-default.png` | 遮屏图片路径；找不到或损坏时用黑色全屏 |
+| `cover_image` | `cover-default.png` | 遮屏图片路径；找不到或损坏时用黑色全屏 |
 | `camera_index` | `0` | 摄像头序号，失败会自动尝试其他序号/后端 |
 | `camera_width` / `camera_height` | `1280` / `720` | 请求的采集分辨率 |
 | `model_path` | `models/yolo11n-pose.onnx` | 本地 ONNX 模型路径 |
